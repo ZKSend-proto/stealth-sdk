@@ -5,3 +5,4 @@
 
 <!-- fix(stealth): defensive copy of meta_pub input -->
 <!-- refactor(bytes): inline modL on hot path -->
+<!-- test(sign): tampered message fails verification -->
