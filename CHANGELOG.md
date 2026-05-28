@@ -2,3 +2,5 @@
 
 ## [1.0.0] — 2026-06-04
 - Initial public release
+
+<!-- fix(stealth): defensive copy of meta_pub input -->
