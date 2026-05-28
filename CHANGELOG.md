@@ -7,3 +7,4 @@
 <!-- refactor(bytes): inline modL on hot path -->
 <!-- test(sign): tampered message fails verification -->
 <!-- test(memo): rejects non-nt1: prefix -->
+<!-- test(payLink): accepts ?m= query form too -->
