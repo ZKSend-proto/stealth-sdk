@@ -12,3 +12,4 @@
 <!-- fix(base58): correct error message position index -->
 <!-- docs: add API reference table -->
 <!-- test(stealth): 50-iteration property check -->
+<!-- chore: dependabot bumps @noble/hashes -->
