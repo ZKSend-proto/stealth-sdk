@@ -8,3 +8,4 @@
 <!-- test(sign): tampered message fails verification -->
 <!-- test(memo): rejects non-nt1: prefix -->
 <!-- test(payLink): accepts ?m= query form too -->
+<!-- perf(stealth): reuse Point for tweak·G calculation -->
