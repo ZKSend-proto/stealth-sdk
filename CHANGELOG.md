@@ -9,3 +9,4 @@
 <!-- test(memo): rejects non-nt1: prefix -->
 <!-- test(payLink): accepts ?m= query form too -->
 <!-- perf(stealth): reuse Point for tweak·G calculation -->
+<!-- fix(base58): correct error message position index -->
