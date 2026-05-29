@@ -11,3 +11,4 @@
 <!-- perf(stealth): reuse Point for tweak·G calculation -->
 <!-- fix(base58): correct error message position index -->
 <!-- docs: add API reference table -->
+<!-- test(stealth): 50-iteration property check -->
