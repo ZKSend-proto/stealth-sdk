@@ -14,3 +14,4 @@
 <!-- test(stealth): 50-iteration property check -->
 <!-- chore: dependabot bumps @noble/hashes -->
 <!-- ci: cache npm via lockfile (deferred) -->
+<!-- fix(payLink): accept trailing slash on origin -->
