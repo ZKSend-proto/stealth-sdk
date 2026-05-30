@@ -15,3 +15,4 @@
 <!-- chore: dependabot bumps @noble/hashes -->
 <!-- ci: cache npm via lockfile (deferred) -->
 <!-- fix(payLink): accept trailing slash on origin -->
+<!-- test: VERSION constant matches package.json -->
