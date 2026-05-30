@@ -16,3 +16,4 @@
 <!-- ci: cache npm via lockfile (deferred) -->
 <!-- fix(payLink): accept trailing slash on origin -->
 <!-- test: VERSION constant matches package.json -->
+<!-- perf(bytes): skip allocation in bytesEqual fast-pa -->
