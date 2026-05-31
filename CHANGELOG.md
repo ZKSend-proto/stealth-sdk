@@ -17,3 +17,4 @@
 <!-- fix(payLink): accept trailing slash on origin -->
 <!-- test: VERSION constant matches package.json -->
 <!-- perf(bytes): skip allocation in bytesEqual fast-pa -->
+<!-- chore: bump @solana/web3.js peer to ^1.95.3 -->
