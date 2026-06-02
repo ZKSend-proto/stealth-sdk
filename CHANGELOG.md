@@ -20,3 +20,4 @@
 <!-- chore: bump @solana/web3.js peer to ^1.95.3 -->
 <!-- docs: link to zksend.xyz docs page -->
 <!-- chore: release v1.0.0 -->
+<!-- test: makePayLink uses zksend.xyz by default -->
