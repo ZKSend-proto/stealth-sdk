@@ -21,3 +21,4 @@
 <!-- docs: link to zksend.xyz docs page -->
 <!-- chore: release v1.0.0 -->
 <!-- test: makePayLink uses zksend.xyz by default -->
+<!-- fix(memo): treat memo over 64-byte length as inval -->
