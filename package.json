@@ -48,7 +48,7 @@
     "@solana/web3.js": "^1.95.3",
     "tsup": "^8.3.0",
     "typescript": "^5.6.0",
-    "vitest": "^2.1.0"
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": ">=18"
